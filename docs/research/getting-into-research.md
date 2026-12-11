@@ -81,7 +81,7 @@ All three awards below go through one URI cycle with a **February** deadline. Yo
 !!! note "URI Stipend amount"
     Older URI documents (such as a 2017 program guide that is still online) list a smaller amount, and the USRA's $6,000 NSERC portion sometimes gets mixed up with it. The current figure on URI's [detailed eligibility page](https://www.ualberta.ca/en/current-students/undergraduate-research-initiative/funding/uri-streamlined-application-detailed-eligibility.html) is **$7,500**.
 
-The URI Stipend and Alberta Innovates studentship share one [URI Streamlined Application](https://www.ualberta.ca/en/current-students/undergraduate-research-initiative/funding/uri-streamlined-application-awardshub.html) on AwardsHub: a plain-language research proposal and personal statement (you write them) plus a mentorship plan (your supervisor writes it). In the last cycle, 237 of 588 applicants (40%) got an offer. Each supervisor can back at most four students in the streamlined competition.
+The URI Stipend and Alberta Innovates studentship share one [URI Streamlined Application](https://www.ualberta.ca/en/current-students/undergraduate-research-initiative/funding/uri-streamlined-application-awardshub.html) on AwardsHub: a plain-language research proposal and personal statement (you write them) plus a mentorship plan (your supervisor writes it). As of October 2026, URI reported that in its previous competition 237 of 588 applicants (40%) got an offer. Each supervisor can back at most four students in the streamlined competition.
 
 **2026-27 timeline:**
 
@@ -90,7 +90,7 @@ The URI Stipend and Alberta Innovates studentship share one [URI Streamlined App
 | October-November 2026 | Find a supervisor. This is the step people leave too late |
 | November 2026 | URI info sessions and application template released ([details](https://www.ualberta.ca/en/current-students/undergraduate-research-initiative/funding/uri-streamlined-application-awardshub.html)) |
 | January 2027 | Book a URI advising appointment early; they fill up |
-| February 2027 (exact date TBA) | Deadline for both USRA and the streamlined application ([URI funding page](https://www.ualberta.ca/en/current-students/undergraduate-research-initiative/funding/index.html)). Last year's was February 2 |
+| February 2027 (exact date TBA) | Deadline for both USRA and the streamlined application ([URI funding page](https://www.ualberta.ca/en/current-students/undergraduate-research-initiative/funding/index.html)). The 2026 deadline was February 2 |
 | Late March 2027 | Decisions |
 
 If you don't get funded, URI suggests asking your supervisor about paying you from a grant or converting the project to course credit, and reapplying next year.
