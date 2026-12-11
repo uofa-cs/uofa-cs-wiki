@@ -121,12 +121,12 @@ This covers the Major: all three of 201/229/291 (only two are required, but 229 
 | Y2 Winter | CMPUT 291, CMPUT 261, CMPUT 365, CMPUT 366 | + 1 |
 | Y3 Fall | CMPUT 301, CMPUT 379, CMPUT 328, CMPUT 304 | + 1 |
 | Y3 Winter | CMPUT 467, CMPUT 313, CMPUT 325 | + 2 |
-| Y4 Fall | CMPUT 455, CMPUT 461, CMPUT 403 | + 2 |
-| Y4 Winter | CMPUT 469, CMPUT 404 | + 3 |
+| Y4 Fall | CMPUT 455, CMPUT 461, CMPUT 403, CMPUT 401 | + 1 |
+| Y4 Winter | CMPUT 469, CMPUT 404, CMPUT 474 | + 2 |
 
 Notes on this plan:
 
-- Because of 275, there is no 201. **301 is the replacement** for 201 that the calendar requires, so it doesn't also count toward the 18 units of 300/400-level electives (379, 304, 313, 325, 403, 404 do).
+- Because of 275, there is no 201. **301 is the replacement** for 201 that the calendar requires, so it doesn't also count toward the 18 units of 300/400-level electives (379, 304, 313, 325, 403, 404 do). **401 and 474** fill the separate 6 units at the 400 level; the calendar lists those on top of the 18, which is how the option reaches 90 units.
 - 328 fills the "one of 312/328/340/350" slot; 455 and 461 fill "two of 412/455/461/463".
 - Year 2 is the crunch: four or five CMPUT courses per term. If that's too much, push 366 to Year 3 (it runs both terms).
 - Using MATH 125 and the 134/144/154 calculus instead works the same way; Honors just also accepts 117/118/127.
