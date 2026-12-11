@@ -26,19 +26,14 @@ last_verified: '2026-10-01'
 
 ## What Students Say
 
-> Imported from the original course reviews page, which mixed student contributions with summarized Reddit discussion. Tips aren't term-stamped yet; if you've taken this course recently, [add your experience](https://github.com/uofa-cs/uofa-cs-wiki/issues/new?template=course-review.yml).
+> Contributed by students in April 2026, before the wiki asked for term stamps. If you've taken this course recently, [add your experience](https://github.com/uofa-cs/uofa-cs-wiki/issues/new?template=course-review.yml).
 
-For anyone pursuing Computer Science, this course is extremely useful, but it is especially important for anyone pursuing a career in systems. Completing 379 opens up further systems courses, including CMPUT 481 (Parallel and Distributed Systems), which requires it. Students say it is one of the most professor-dependent courses in the program; the same material can result in a very different experience depending on who's teaching.
+For anyone pursuing Computer Science, this course is extremely useful, but it is especially important for anyone pursuing a career in systems. Completing 379 opens up further systems courses, including CMPUT 481 (Parallel and Distributed Systems), which requires it.
 
 Students recommend the free online textbook, [*Operating Systems: Three Easy Pieces*](https://pages.cs.wisc.edu/~remzi/OSTEP/).
 
-**Reviews:**
-> "It's basically an extension of 201 with more interesting theory and a little bit of new programming. Definitely worth taking."
-> "It can be up there in difficulty; my prof curved it so nobody got an A."
-
 **Instructor notes:**
-- **Omid Ardakanian:** solid coverage in lectures; accommodating, with a midterm and final described as "very reasonable if you pay attention."
-- **Ioannis Nikolaidis:** entertaining with tangents; hard assignments and tests. The textbook is essential in his sections; his lectures don't cover everything.
+- **Omid Ardakanian:** solid coverage in lectures; accommodating.
 - **Paul Lu:** also teaches 481, where students find his lectures very engaging. In 379, one student found that exams asked about intricacies that lectures didn't cover in depth, so lean on the textbook.
 
 **Student tips:**

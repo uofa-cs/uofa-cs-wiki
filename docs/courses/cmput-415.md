@@ -32,14 +32,13 @@ A sequence of team projects in C++ with ANTLR and MLIR/LLVM: Generator, a LOLCOD
 
 ## What Students Say
 
-> Imported from the original course reviews page, which mixed student contributions with summarized Reddit discussion. Tips aren't term-stamped yet; if you've taken this course recently, [add your experience](https://github.com/uofa-cs/uofa-cs-wiki/issues/new?template=course-review.yml).
+> Contributed by students in April 2026, before the wiki asked for term stamps. If you've taken this course recently, [add your experience](https://github.com/uofa-cs/uofa-cs-wiki/issues/new?template=course-review.yml).
 
 Grammars (ANTLR4, finite state automata), lexing, parsing (and the history of parsers), abstract syntax trees (AST), semantic analysis (including variable scopes and lifetime), code generation, LLVM/MLIR, compiler optimization (basic blocks, dataflow, available expressions), and register allocation. One of the most work-intensive courses in the program on account of the project.
 
 The Gazprea spec is about 40 pages and glosses over features. Most groups don't finish all features. Part of your evaluation is competitive testing: every team submits a test suite that checks adherence to the specification and coverage of edge cases, every team's compiler is run against every suite, and you earn points both when other teams' compilers fail your tests and when yours passes theirs.
 
 **Reviews:**
-> "The workload never lets up. You constantly need to be working. As soon as an assignment is done, it's in your best interest to start the next one immediately."
 > "Without a doubt the most work I've had to do for a CMPUT course. Also the course I learned the most in; in retrospect, I would still take it again."
 
 **Student tips:**

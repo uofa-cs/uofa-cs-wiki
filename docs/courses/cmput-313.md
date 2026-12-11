@@ -17,23 +17,17 @@ terms:
 - W20
 latest_term: W27
 catalogue: https://apps.ualberta.ca/catalogue/course/cmput/313
-difficulty: Medium
-workload: Moderate
+difficulty: null
+workload: null
 last_verified: '2026-10-01'
 ---
 
 # CMPUT 313: Computer Networks
 
+## What It Covers
+
+[379](cmput-379.md) is a corequisite, so you'll take 313 alongside or after operating systems.
+
 ## What Students Say
 
-> Imported from the original course reviews page, which mixed student contributions with summarized Reddit discussion. Tips aren't term-stamped yet; if you've taken this course recently, [add your experience](https://github.com/uofa-cs/uofa-cs-wiki/issues/new?template=course-review.yml).
-
-Often cited as "boring but useful." Students who go on to do backend or infrastructure work often say they wished they'd paid more attention.
-
-"313 is drier than the desert. Not much relevancy to modern hands-on networking that you'd see for most CS work unless you want to get deep into network protocols."
-
-**Instructor notes:**
-- **Ioannis Nikolaidis:** entertaining lectures with frequent (often interesting) tangents; assignments are tough but rewarding.
-
-**Student tips:**
-- 379 is a corequisite, so you'll take 313 alongside or after operating systems. Students find the two complement each other.
+Nobody has reviewed this course yet. If you've taken it, [add a review](https://github.com/uofa-cs/uofa-cs-wiki/issues/new?template=course-review.yml) (no git needed).

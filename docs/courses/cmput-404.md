@@ -32,14 +32,13 @@ The project is "Social Distribution": a federated social network where each team
 
 ## What Students Say
 
-> Imported from the original course reviews page, which mixed student contributions with summarized Reddit discussion. Tips aren't term-stamped yet; if you've taken this course recently, [add your experience](https://github.com/uofa-cs/uofa-cs-wiki/issues/new?template=course-review.yml).
+> Contributed by students in April 2026, before the wiki asked for term stamps. If you've taken this course recently, [add your experience](https://github.com/uofa-cs/uofa-cs-wiki/issues/new?template=course-review.yml).
 
-The material is highly practical, though some students report that specific tooling examples can feel slightly outdated in certain offerings.
+Some students report that specific tooling examples can feel slightly outdated in certain offerings.
 
 **Instructor notes:**
 - **Hazel Campbell:** grading is driven mostly by ongoing project work, so the key is staying on top of the course load from week one.
 
 **Student tips:**
-- If you want to use a modern frontend framework, check the current spec first: you'll be on your own for support.
 - Form your group early, ideally before the class formally requires team formation. Students who pre-screen teammates (reliability, prior project history, communication) report better outcomes.
 - The group project can make or break your experience. Even with contribution adjustments, weak team participation can still hurt marks; this is a common reason students drop the course.

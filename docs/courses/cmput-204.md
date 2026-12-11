@@ -17,8 +17,8 @@ terms:
 - F23
 latest_term: W27
 catalogue: https://apps.ualberta.ca/catalogue/course/cmput/204
-difficulty: Medium-Hard
-workload: Moderate-Heavy
+difficulty: null
+workload: null
 last_verified: '2026-10-01'
 ---
 
@@ -26,15 +26,4 @@ last_verified: '2026-10-01'
 
 ## What Students Say
 
-> Imported from the original course reviews page, which mixed student contributions with summarized Reddit discussion. Tips aren't term-stamped yet; if you've taken this course recently, [add your experience](https://github.com/uofa-cs/uofa-cs-wiki/issues/new?template=course-review.yml).
-
-Big-O analysis, sorting, graphs, dynamic programming, greedy algorithms. Mostly pen-and-paper design and proofs rather than programming. This is the material coding interviews draw on most, so take it seriously and revisit it before each interview season.
-
-**Instructor notes:**
-- **Martin Mueller:** text-heavy slides; assignments are considered fair and the course rewards steady work.
-- **Zachary Friggstad:** fast-paced lectures, but he'll slow down if asked. Active on the course Discord and has solved Kattis problems live in class.
-
-**Student tips:**
-- Do practice problems beyond the assignments. 204 material is best learned by doing, not reading.
-- If you plan to take competitive programming ([CMPUT 403](cmput-403.md), which requires 204), start building those habits now.
-- 204 is hard in a different way from 201: abstract, not mechanical. Budget time accordingly.
+Nobody has reviewed this course yet. If you've taken it, [add a review](https://github.com/uofa-cs/uofa-cs-wiki/issues/new?template=course-review.yml) (no git needed).
