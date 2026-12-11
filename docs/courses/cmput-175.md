@@ -17,7 +17,7 @@ terms:
 - F24
 latest_term: W27
 catalogue: https://apps.ualberta.ca/catalogue/course/cmput/175
-difficulty: Medium
+difficulty: null
 workload: null
 languages: [Python]
 last_verified: '2026-10-01'
@@ -27,9 +27,4 @@ last_verified: '2026-10-01'
 
 ## What Students Say
 
-> Imported from the original course reviews page, which mixed student contributions with summarized Reddit discussion. Tips aren't term-stamped yet; if you've taken this course recently, [add your experience](https://github.com/uofa-cs/uofa-cs-wiki/issues/new?template=course-review.yml).
-
-Continues from 174. Object-oriented programming, more complex data structures, recursion deepened. The jump from 174 to 175 catches a lot of students by surprise.
-
-**Student tips:**
-- The object-oriented ideas introduced here (classes, inheritance) come back in [301](cmput-301.md)'s object-oriented design. Don't treat this as just "more Python."
+Nobody has reviewed this course yet. If you've taken it, [add a review](https://github.com/uofa-cs/uofa-cs-wiki/issues/new?template=course-review.yml) (no git needed).

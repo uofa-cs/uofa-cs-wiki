@@ -18,7 +18,7 @@ terms:
 latest_term: W27
 catalogue: https://apps.ualberta.ca/catalogue/course/cmput/174
 difficulty: null
-workload: Moderate
+workload: null
 languages: [Python]
 last_verified: '2026-10-01'
 ---
@@ -27,15 +27,4 @@ last_verified: '2026-10-01'
 
 ## What Students Say
 
-> Imported from the original course reviews page, which mixed student contributions with summarized Reddit discussion. Tips aren't term-stamped yet; if you've taken this course recently, [add your experience](https://github.com/uofa-cs/uofa-cs-wiki/issues/new?template=course-review.yml).
-
-First-year Python course. Variables, control flow, functions, recursion, basic data structures. The pace is manageable for students who engage consistently, but students who miss lectures and try to catch up before exams frequently struggle; programming doesn't work that way.
-
-**Instructor notes:**
-- **Osmar Zaiane:** interactive lectures with props and in-class questions. Expect frequent assessments (3-4 per week in past offerings), which keeps you on pace but adds up.
-- **Joerg Sander:** works through problems with the class rather than presenting finished solutions; students without prior experience have found this approachable.
-
-**Student tips:**
-- Do your labs independently. Students who collaborate too closely or use AI on labs fail to build the actual skill and later struggle.
-- If you have prior Python experience, 174 might feel slow. Don't coast.
-- The jump from 174 to 175 is real. Don't let an easy 174 make you complacent.
+Nobody has reviewed this course yet. If you've taken it, [add a review](https://github.com/uofa-cs/uofa-cs-wiki/issues/new?template=course-review.yml) (no git needed).
