@@ -17,7 +17,7 @@ terms:
 - F22
 latest_term: F26
 catalogue: https://apps.ualberta.ca/catalogue/course/cmput/466
-difficulty: Hard-Brutal (instructor-dependent)
+difficulty: null
 workload: Heavy
 last_verified: '2026-10-01'
 ---

@@ -18,7 +18,7 @@ terms:
 latest_term: W27
 catalogue: https://apps.ualberta.ca/catalogue/course/cmput/275
 difficulty: Hard
-workload: Heavy-Overwhelming
+workload: null
 languages: [C++]
 last_verified: '2026-10-01'
 ---

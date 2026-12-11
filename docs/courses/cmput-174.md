@@ -17,7 +17,7 @@ terms:
 - F24
 latest_term: W27
 catalogue: https://apps.ualberta.ca/catalogue/course/cmput/174
-difficulty: Easy-Medium
+difficulty: null
 workload: Moderate
 languages: [Python]
 last_verified: '2026-10-01'
