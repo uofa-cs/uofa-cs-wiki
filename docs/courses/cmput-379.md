@@ -18,7 +18,7 @@ terms:
 latest_term: W27
 catalogue: https://apps.ualberta.ca/catalogue/course/cmput/379
 difficulty: Medium
-workload: Light-Heavy (instructor-dependent)
+workload: null
 last_verified: '2026-10-01'
 ---
 

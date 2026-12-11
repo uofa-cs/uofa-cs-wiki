@@ -47,15 +47,15 @@ Facts in frontmatter (machine-checkable), experience in the body (human-written)
 ---
 code: CMPUT 201
 title: Practical Programming Methodology
-prereqs: "CMPUT 175 or 274"
-languages: [C]
-textbook: "C Programming: A Modern Approach (K. N. King)"
+prerequisites: CMPUT 175.
 catalogue: https://apps.ualberta.ca/catalogue/course/cmput/201
-last_verified: 2026-10-01
+last_verified: '2026-10-01'
+languages: [C, gcc, gdb, valgrind, Make, Git]
+textbook: "C Programming: A Modern Approach, 2nd ed. (K. N. King)"
 ---
 ```
 
-Body sections: What it covers, Workload and assessment, Tips (signed with term), Pairs well / badly with.
+Body sections: What It Covers, What Students Say (instructor notes, tips signed with term, pairs well / badly with). The full field list is in [`templates/course.md`](https://github.com/uofa-cs/uofa-cs-wiki/blob/main/templates/course.md).
 
 ## How we use AI this time
 

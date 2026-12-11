@@ -18,7 +18,7 @@ terms:
 latest_term: W27
 catalogue: https://apps.ualberta.ca/catalogue/course/cmput/301
 difficulty: Medium
-workload: Heavy (team-dependent)
+workload: Heavy
 languages: ["Java", "Android", "Firebase", "Git"]
 textbook: None required (open-access web resources)
 course_site: "https://ualberta-cmput301.github.io/"
