@@ -78,6 +78,9 @@ All three awards below go through one URI cycle with a **February** deadline. Yo
 | [URI Undergraduate Researcher Stipend](https://www.ualberta.ca/en/current-students/undergraduate-research-initiative/funding/uri-streamlined-application-detailed-eligibility.html) | **$7,500** for a 4-12 month project | Current UofA undergrads in their first degree, any year; satisfactory standing (normally 2.0 GPA) | GPA is **not** considered in adjudication. One per lifetime. No citizenship requirement is listed, so this is the main option for international students |
 | [Alberta Innovates Summer Research Studentship](https://www.ualberta.ca/en/current-students/undergraduate-research-initiative/funding/uri-streamlined-application-detailed-eligibility.html) | **$1,875/month** for 2-4 months, May-August (up to $7,500) | Undergrads at a Canadian institution; minimum 3.0 cumulative GPA | Health research only. CS projects fit the "Digital Health + Data-Driven Systems" priority area (e.g. evaluating clinical AI/ML models) |
 
+!!! note "URI Stipend amount"
+    Older URI documents (such as a 2017 program guide that is still online) list a smaller amount, and the USRA's $6,000 NSERC portion sometimes gets mixed up with it. The current figure on URI's [detailed eligibility page](https://www.ualberta.ca/en/current-students/undergraduate-research-initiative/funding/uri-streamlined-application-detailed-eligibility.html) is **$7,500**.
+
 The URI Stipend and Alberta Innovates studentship share one [URI Streamlined Application](https://www.ualberta.ca/en/current-students/undergraduate-research-initiative/funding/uri-streamlined-application-awardshub.html) on AwardsHub: a plain-language research proposal and personal statement (you write them) plus a mentorship plan (your supervisor writes it). In the last cycle, 237 of 588 applicants (40%) got an offer. Each supervisor can back at most four students in the streamlined competition.
 
 **2026-27 timeline:**
@@ -91,9 +94,6 @@ The URI Stipend and Alberta Innovates studentship share one [URI Streamlined App
 | Late March 2027 | Decisions |
 
 If you don't get funded, URI suggests asking your supervisor about paying you from a grant or converting the project to course credit, and reapplying next year.
-
-These awards also appear on [Scholarships and Awards](../resources/scholarships.md).
-
 ---
 
 ## On your resume

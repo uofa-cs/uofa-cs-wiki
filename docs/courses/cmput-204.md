@@ -17,8 +17,8 @@ terms:
 - F23
 latest_term: W27
 catalogue: https://apps.ualberta.ca/catalogue/course/cmput/204
-difficulty: Medium-Hard
-workload: Moderate-Heavy
+difficulty: null
+workload: null
 last_verified: '2026-10-01'
 ---
 

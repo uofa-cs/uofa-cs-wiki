@@ -18,7 +18,7 @@ terms:
 latest_term: W27
 catalogue: https://apps.ualberta.ca/catalogue/course/cmput/175
 difficulty: Medium
-workload: Moderate-Heavy
+workload: null
 languages: [Python]
 last_verified: '2026-10-01'
 ---

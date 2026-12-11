@@ -18,7 +18,7 @@ terms:
 latest_term: F26
 catalogue: https://apps.ualberta.ca/catalogue/course/cmput/274
 difficulty: Hard
-workload: Heavy-Overwhelming
+workload: null
 languages: [Python, Linux]
 last_verified: '2026-10-01'
 ---

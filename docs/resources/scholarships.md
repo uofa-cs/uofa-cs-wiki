@@ -48,18 +48,7 @@ Not money, but worth listing on resumes and grad applications. The 2026-27 calen
 
 ## Paid undergraduate research
 
-All three run through the Undergraduate Research Initiative (URI) with one **February** deadline (February 2027, exact date TBA; last year's was February 2) for projects starting the following Summer, Fall, or Winter. Each needs a confirmed supervisor before you apply ([URI funding page](https://www.ualberta.ca/en/current-students/undergraduate-research-initiative/funding/index.html)).
-
-| Award | Value | Who |
-|---|---|---|
-| [NSERC USRA](https://www.ualberta.ca/en/current-students/undergraduate-research-initiative/funding/usra.html) | $6,000 + at least $2,400 supervisor top-up = **at least $8,400** for 16 weeks | Canadian citizens, PRs, Protected Persons; cumulative average normally at least B-; max three over your degree ([NSERC](https://nserc-crsng.canada.ca/en/funding-opportunity/undergraduate-student-research-awards)) |
-| [URI Undergraduate Researcher Stipend](https://www.ualberta.ca/en/current-students/undergraduate-research-initiative/funding/uri-streamlined-application-detailed-eligibility.html) | **$7,500** for a 4-12 month project | Current UofA undergrads in their first degree, satisfactory standing; GPA not used in adjudication; once per lifetime; no citizenship requirement listed |
-| [Alberta Innovates Summer Research Studentship](https://www.ualberta.ca/en/current-students/undergraduate-research-initiative/funding/uri-streamlined-application-detailed-eligibility.html) | **$1,875/month** for 2-4 months, May-August | Minimum 3.0 cumulative GPA; health research only (CS fits under "Digital Health + Data-Driven Systems") |
-
-!!! note "URI Stipend amount"
-    Older URI documents (such as a 2017 program guide that is still online) list a smaller amount, and the USRA's $6,000 NSERC portion sometimes gets mixed up with it. The current figure on URI's [detailed eligibility page](https://www.ualberta.ca/en/current-students/undergraduate-research-initiative/funding/uri-streamlined-application-detailed-eligibility.html) is **$7,500**.
-
-About 40% of streamlined applicants got an offer last cycle ([URI](https://www.ualberta.ca/en/current-students/undergraduate-research-initiative/funding/uri-streamlined-application-awardshub.html)). How to find a supervisor and what the timeline looks like: [Getting Into Research](../research/getting-into-research.md).
+Three awards pay undergraduates to do research over a summer or term: the NSERC USRA, the URI Undergraduate Researcher Stipend (the main option for international students), and the Alberta Innovates Summer Research Studentship. All three need a confirmed supervisor and share a February deadline. Amounts, eligibility, how to apply, and the timeline are on [Getting Into Research](../research/getting-into-research.md#3-paid-research-awards).
 
 ---
 

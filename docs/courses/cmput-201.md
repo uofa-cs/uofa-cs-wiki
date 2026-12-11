@@ -17,7 +17,7 @@ terms:
 - W24
 latest_term: W27
 catalogue: https://apps.ualberta.ca/catalogue/course/cmput/201
-difficulty: Hard-Brutal
+difficulty: null
 workload: Heavy
 languages: [C, gcc, gdb, valgrind, Make, Git]
 textbook: "C Programming: A Modern Approach, 2nd ed. (K. N. King)"
@@ -37,8 +37,8 @@ Alongside learning C, this will be your first encounter with GitHub. You will le
 The TAs (who design nearly every lab) and the professors will not hold back. Labs and in-class coding exercises (ICCs) will require knowledge about algorithms and data structures from 175, complementing 272 and 204 as well. You need to know linked lists and sorting algorithms. Despite the low averages and the soul-crushing assignments, you will become a more resilient programmer.
 
 **Instructor notes:**
-- **Henry Tang:** thorough notes and clear lectures. Same difficulty as other sections, with a less lenient curve than Dr. Lin's.
-- **Guohui Lin:** equally knowledgeable; don't judge the section by online ratings. His notes work best as a supplement after reading the textbook, though you can do well from the notes alone. Has had a lenient curve.
+- **Henry Tang:** thorough notes and clear lectures.
+- **Guohui Lin:** notes work best as a supplement after reading the textbook, though you can do well from the notes alone.
 
 **Student tips:**
 - Get the textbook: *C Programming: A Modern Approach* (2nd ed.) by K. N. King (the assigned text on the [Fall 2025 course page](https://webdocs.cs.ualberta.ca/~ghlin/cmput201.php)). It will teach you almost everything about C's syntax and some ADT implementations.
