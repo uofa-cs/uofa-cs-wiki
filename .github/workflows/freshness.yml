@@ -14,14 +14,14 @@ jobs:
     name: Sync course facts from the catalogue
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           path: wiki-content
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           repository: uofa-cs/wiki-tooling
           path: tooling
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.12"
       - run: pip install pyyaml
@@ -34,7 +34,7 @@ jobs:
           python tooling/scripts/catalogue.py nav wiki-content/docs/courses --update wiki-content/nav.yml
 
       - name: Open a pull request if anything changed
-        uses: peter-evans/create-pull-request@v7
+        uses: peter-evans/create-pull-request@22a9089034f40e5a961c8808d113e2c98fb63676 # v7.0.11
         with:
           path: wiki-content
           branch: automation/catalogue-sync
@@ -50,20 +50,20 @@ jobs:
     name: Check links and stale pages
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           path: wiki-content
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           repository: uofa-cs/wiki-tooling
           path: tooling
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.12"
 
       - name: Check external links
         id: lychee
-        uses: lycheeverse/lychee-action@v2
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           args: >-
             --no-progress --max-concurrency 4 --accept 200,206,429
@@ -103,9 +103,9 @@ jobs:
 
       - name: Open or update the freshness issue
         if: steps.lychee.outputs.exit_code != 0 || env.STALE == '1'
-        uses: peter-evans/create-issue-from-file@v5
+        uses: peter-evans/create-issue-from-file@e8ef132d6df98ed982188e460ebb3b5d4ef3a9cd # v5.0.1
         with:
           title: "Freshness report: broken links and pages to re-verify"
           content-filepath: issue.md
           issue-number: ${{ steps.existing.outputs.number }}
-          labels: correction, automation
+          labels: automation
