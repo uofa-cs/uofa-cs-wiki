@@ -1,6 +1,6 @@
 # Internships
 
-When to apply, where UofA students find postings, and what the market looks like right now. For the rules of the Faculty's internship program, see the [Science Internship Program (SIP)](science-internship-program.md); for local employers, see [Edmonton's Tech Scene](edmonton-tech-scene.md).
+When to apply, where UofA students find postings, and what the market looked like in 2025-26. For the rules of the Faculty's internship program, see the [Science Internship Program (SIP)](science-internship-program.md); for local employers, see [Edmonton's Tech Scene](edmonton-tech-scene.md).
 
 *Last verified: October 2026.*
 
@@ -45,7 +45,7 @@ You don't have to choose one. SIP gives you 4 to 16 month placements, campusBRID
 It got harder, then eased a little. The numbers:
 
 - **Student summer jobs in Canada:** returning students averaged **17.9% unemployment** in summer 2025, the highest since 2009 apart from 2020 ([Statistics Canada, Sept 2025](https://www150.statcan.gc.ca/n1/daily-quotidien/250905/dq250905a-eng.htm)). Summer 2026 improved to **15.9%**, and to 9.2% for returning students aged 20 to 24 (down from 12.3%) ([Statistics Canada, Sept 2026](https://www150.statcan.gc.ca/n1/daily-quotidien/260904/dq260904a-eng.htm)).
-- **Early-20s jobs in Canada:** Indeed's Hiring Lab found employment losses for 20 to 24 year olds concentrated in professional and technical services and finance, and postings in tech remain weaker relative to pre-pandemic levels than other fields ([Indeed Hiring Lab, May 2026](https://hiringlab.indeed.com/en-ca/2026/05/06/canadian-youth-labour-market-struggles-continue/)).
+- **Early-20s jobs in Canada:** Indeed's Hiring Lab found employment losses for 20 to 24 year olds concentrated in professional and technical services and finance, and that, as of May 2026, tech postings were still weaker relative to pre-pandemic levels than other fields ([Indeed Hiring Lab, May 2026](https://hiringlab.indeed.com/en-ca/2026/05/06/canadian-youth-labour-market-struggles-continue/)).
 - **More applicants per posting (US data):** on Handshake, the main US campus job board, postings fell 15% and applications per job rose 30% over the 2024-25 year ([Handshake, Class of 2025](https://joinhandshake.com/network-trends/class-of-2025-graduation/)). Software engineering dropped from a top-five most-posted entry-level role to ninth ([Handshake, CS spotlight](https://joinhandshake.com/blog/network-trends/class-of-2026-spotlight-computer-science/)).
 - **Fewer new-grad hires at big tech:** SignalFire's 2025 report found new grads were 7% of big-tech hires, with new-grad hiring down 25% from 2023 and more than 50% from 2019 ([SignalFire](https://www.signalfire.com/blog/signalfire-state-of-talent-report-2025)).
 

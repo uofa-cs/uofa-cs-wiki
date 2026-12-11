@@ -1,6 +1,6 @@
 # Edmonton's Tech Scene
 
-Edmonton is a real but small tech market. A handful of local companies hire CS students, the public sector and utilities hire a lot of IT staff, and AI research (Amii, Huawei's lab) punches above the city's weight. Most of the biggest-name internships are elsewhere or remote, so treat Edmonton as one market among several, not your only one.
+As of Fall 2026, Edmonton is a real but small tech market. A handful of local companies hire CS students, the public sector and utilities hire a lot of IT staff, and AI research (Amii, Huawei's lab) punches above the city's weight. Most of the biggest-name internships are elsewhere or remote, so treat Edmonton as one market among several, not your only one.
 
 *Last verified: October 2026.*
 
@@ -25,7 +25,7 @@ Edmonton's range is $30.00 to $72.12/hr for developers and $32.50 to $72.55/hr f
 | Toronto | $2,046 | 3.0% |
 | Vancouver | $2,363 | 3.7% |
 
-These averages include older units; a unit you move into today will cost more, especially in Toronto and Vancouver.
+These averages include older units, so a new lease usually costs more than the average, especially in Toronto and Vancouver.
 
 **Our take:** the best financial setup is a remote job paying a national or US salary while you live in Edmonton. That's easier mid-career than as a new grad, when in-person mentorship matters more. Early on, don't rule out moving for a strong first job.
 

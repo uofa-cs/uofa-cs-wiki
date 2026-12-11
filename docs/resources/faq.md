@@ -100,7 +100,7 @@ Pick two or three faculty whose recent papers interest you, from [Research Areas
 
 ### Should I go to grad school?
 
-Yes if you want research or ML roles where a thesis MSc is increasingly the floor; probably not if you want to be a software engineer. UofA CS admits once a year, you need a supervisor to agree to take you, and funded positions are the norm. See [Grad School](../research/grad-school.md).
+Yes if you want research or ML roles where, as of 2026, a thesis MSc is increasingly the floor; probably not if you want to be a software engineer. UofA CS admits once a year, you need a supervisor to agree to take you, and funded positions are the norm. See [Grad School](../research/grad-school.md).
 
 ---
 

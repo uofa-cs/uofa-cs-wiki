@@ -10,7 +10,7 @@ Community meetups come and go; check the link before you go.
 
 | Meetup | What it is | Link |
 |---|---|---|
-| **AI Tinkerers Edmonton** | Monthly-ish, demo-first evenings (live code, no vendor pitches) for people building with AI. Hosted at AltaML and Edmonton Unlimited; 11 events in the past year. | [edmonton.aitinkerers.org](https://edmonton.aitinkerers.org/) |
+| **AI Tinkerers Edmonton** | Monthly-ish, demo-first evenings (live code, no vendor pitches) for people building with AI. Hosted at AltaML and Edmonton Unlimited; 11 events in the year to October 2026. | [edmonton.aitinkerers.org](https://edmonton.aitinkerers.org/) |
 | **Dev Edmonton JavaScript, Python & Ruby** | The old YEG JS, Python, and Ruby groups meeting together. Beginner-friendly. Edmonton Unlimited's Meetup group also runs a weekly online Dev Chat and Edmonton Tech Wednesdays. | [Edmonton Unlimited Meetup](https://www.meetup.com/edmontonunlimited/) |
 | **OWASP Edmonton** | Application security talks and socials; has held events at UofA, including a secure coding tournament in October 2025. | [Meetup](https://www.meetup.com/owasp-edmonton/) |
 | **DemoCamp Edmonton** | Volunteer-run since 2008: about ten minutes to demo a real, working product, no slides. Irregular schedule; the last confirmed one was DemoCamp 61 at Amii in October 2025. | [Eventbrite](https://www.eventbrite.ca/o/democamp-edmonton-56126644423) |

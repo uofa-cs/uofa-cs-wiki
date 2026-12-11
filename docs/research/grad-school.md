@@ -4,7 +4,7 @@
 
 ## Is it worth it?
 
-**Probably yes** if you want to do research (in academia or as a research scientist at an industry lab), or you want ML/AI roles where a thesis-based MSc is increasingly the floor.
+**Probably yes** if you want to do research (in academia or as a research scientist at an industry lab), or you want ML/AI roles where, as of 2026, a thesis-based MSc is increasingly the floor.
 
 **Probably no** if you want to be a software engineer and don't have a specific area that needs it. Two good internships will do more for you than two more years of school. The worst reason to go is that the job market is scary and school feels safe.
 
